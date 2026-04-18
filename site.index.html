@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CIEP 511</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* HEADER FIXO */
+header {
+    background: #003366;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1509062522246-3755977927d7') no-repeat center/cover;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.btn {
+    background: #00aaff;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* SEÇÕES */
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+/* MATRÍCULA */
+.matricula {
+    background: #003366;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.matricula .btn {
+    background: #25D366;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #002244;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CIEP 511</div>
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#ensino">Ensino</a>
+        <a href="#matricula">Matrícula</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>CIEP 511</h1>
+        <p>Formando cidadãos através de uma educação pública organizada e de qualidade</p>
+        <a href="#sobre" class="btn">Conheça a escola</a>
+    </div>
+</section>
+
+<section id="sobre" style="background: #ffffff; padding: 80px 20px;">
+    
+    <div style="max-width: 900px; margin: auto; text-align: center;">
+        
+        <h2 style="color: #003366; font-size: 32px; margin-bottom: 15px;">
+            Sobre o CIEP 511
+        </h2>
+
+        <!-- LINHA DECORATIVA -->
+        <div style="width: 60px; height: 4px; background: #00aaff; margin: 10px auto 30px;"></div>
+
+        <p style="color: #444; font-size: 18px; line-height: 1.7; margin-bottom: 20px;">
+            O <strong style="color:#003366;">CIEP 511 Professora Alaíde Araújo Storck Melhor Marques</strong> é uma instituição pública de ensino localizada em Monnerat, comprometida com a formação educacional e cidadã de seus alunos. 
+            Reconhecida por sua organização e qualidade no ensino, a escola oferece um ambiente estruturado que favorece o aprendizado, o desenvolvimento pessoal e a construção de valores.
+        </p>
+
+        <p style="color: #555; font-size: 18px; line-height: 1.7;">
+            Atendendo alunos do Ensino Fundamental II e Ensino Médio, o CIEP 511 atua com responsabilidade, dedicação e foco no futuro dos estudantes, preparando-os para os desafios acadêmicos e profissionais. 
+            A escola busca constantemente promover uma educação inclusiva, acessível e de excelência para toda a comunidade.
+        </p>
+
+    </div>
+
+</section>
+<style>
+/* ANIMAÇÃO */
+.card {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: aparecer 0.8s forwards;
+}
+
+.card:nth-child(1){ animation-delay: 0.1s;}
+.card:nth-child(2){ animation-delay: 0.2s;}
+.card:nth-child(3){ animation-delay: 0.3s;}
+.card:nth-child(4){ animation-delay: 0.4s;}
+.card:nth-child(5){ animation-delay: 0.5s;}
+
+@keyframes aparecer {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* ÍCONES */
+.icon {
+    font-size: 30px;
+    color: #00aaff;
+    margin-bottom: 10px;
+}
+</style>
+
+<section style="background: #eef3f8; padding: 80px 20px;">
+
+<div style="max-width: 1100px; margin: auto; text-align: center;">
+    
+    <h2 style="color: #003366; font-size: 32px;">Atividades e Diferenciais</h2>
+    <div style="width:60px;height:4px;background:#00aaff;margin:10px auto 40px;"></div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:20px;">
+
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+            <i class="fa-solid fa-music icon"></i>
+            <h3>Banda Escolar</h3>
+            <p>Desenvolvimento cultural, disciplina e trabalho em equipe.</p>
+        </div>
+
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+            <i class="fa-solid fa-bus icon"></i>
+            <h3>Passeios Educativos</h3>
+            <p>Aprendizado além da sala de aula com experiências práticas.</p>
+        </div>
+
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+            <i class="fa-solid fa-masks-theater icon"></i>
+            <h3>Semana Cultural</h3>
+            <p>Valorização da arte, cultura e criatividade dos alunos.</p>
+        </div>
+
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 15px rgba(0,0,0,0.1);">
+            <i class="fa-solid fa-flask icon"></i>
+            <h3>Feira de Ciências</h3>
+            <p>Projetos que estimulam pesquisa e pensamento científico.</p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+<section style="padding:80px 20px;background:white;">
+
+<div style="max-width:1100px;margin:auto;text-align:center;">
+
+    <h2 style="color:#003366;font-size:32px;">Cursos SENAI</h2>
+    <div style="width:60px;height:4px;background:#00aaff;margin:10px auto 40px;"></div>
+
+    <p style="color:#555;max-width:700px;margin:auto;margin-bottom:40px;">
+        O CIEP 511 oferece cursos em parceria com o SENAI, proporcionando aos alunos oportunidades de desenvolvimento profissional e contato com áreas modernas do mercado de trabalho.
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:20px;">
+
+        <!-- CURSO 1 -->
+        <div class="card" style="flex:1;min-width:250px;background:#eef3f8;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-lightbulb icon"></i>
+            <h3>Empreendedorismo Maker</h3>
+            <p>Desenvolvimento de ideias, inovação e criação de projetos com foco prático.</p>
+        </div>
+
+        <!-- CURSO 2 -->
+        <div class="card" style="flex:1;min-width:250px;background:#eef3f8;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-chart-line icon"></i>
+            <h3>Marketing Digital</h3>
+            <p>Estratégias de divulgação, redes sociais e presença online.</p>
+        </div>
+
+        <!-- CURSO 3 -->
+        <div class="card" style="flex:1;min-width:250px;background:#eef3f8;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-camera icon"></i>
+            <h3>Fotografia com Smartphone</h3>
+            <p>Técnicas para capturar imagens de qualidade utilizando o celular.</p>
+        </div>
+
+        <!-- CURSO 4 -->
+        <div class="card" style="flex:1;min-width:250px;background:#eef3f8;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-video icon"></i>
+            <h3>Conteúdo para YouTube</h3>
+            <p>Criação de vídeos, edição e desenvolvimento de conteúdo digital.</p>
+        </div>
+
+    </div>
+
+</div>
+</section>	
+<section style="padding:80px 20px;background:#eef3f8;">
+
+<div style="max-width:1100px;margin:auto;text-align:center;">
+
+    <h2 style="color:#003366;font-size:32px;">Apoio ao Aluno</h2>
+    <div style="width:60px;height:4px;background:#00aaff;margin:10px auto 40px;"></div>
+
+    <p style="color:#555;max-width:700px;margin:auto;margin-bottom:40px;">
+        O CIEP 511 oferece suporte educacional aos alunos, auxiliando no desenvolvimento acadêmico e na preparação para novos desafios.
+    </p>
+
+    <div style="display:flex;flex-wrap:wrap;gap:20px;">
+
+        <!-- PRÉ-VESTIBULAR -->
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-graduation-cap icon"></i>
+            <h3>Pré-Vestibular Social</h3>
+            <p>Preparação gratuita para vestibulares e ENEM, auxiliando os alunos na conquista do ensino superior.</p>
+        </div>
+
+        <!-- REFORÇO ESCOLAR -->
+        <div class="card" style="flex:1;min-width:250px;background:white;padding:25px;border-radius:10px;">
+            <i class="fa-solid fa-book-open icon"></i>
+            <h3>Reforço Escolar</h3>
+            <p>Acompanhamento para reforçar conteúdos e melhorar o desempenho dos alunos nas disciplinas.</p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<section id="ensino">
+    <h2>Ensino Oferecido</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Ensino Fundamental II</h3>
+            <p>Do 6º ao 9º ano.</p>
+
+            <a href="https://wa.me/5522992588201?text=Olá!%20Tenho%20interesse%20em%20matrícula%20no%20Ensino%20Fundamental%20II%20do%20CIEP%20511"
+               target="_blank"
+               class="btn">
+               Quero me matricular
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Ensino Médio</h3>
+            <p>Do 1º ao 3º ano.</p>
+
+            <a href="https://wa.me/5522992588201?text=Olá!%20Tenho%20interesse%20em%20matrícula%20no%20Ensino%20Médio%20do%20CIEP%20511"
+               target="_blank"
+               class="btn">
+               Quero me matricular
+            </a>
+        </div>
+
+    </div>
+</section>
+<section id="matricula" class="matricula">
+    <h2>Matrículas Abertas</h2>
+    <p>Garanta sua vaga agora mesmo no CIEP 511.</p>
+
+    <!-- BOTÃO WHATSAPP -->
+   <a href="https://wa.me/5522992588201?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20matrículas%20no%20CIEP%20511.%20Poderia%20me%20ajudar?"
+   target="_blank"
+   class="btn">
+   Fazer Matrícula pelo WhatsApp
+</a>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <p>📍 Monnerat - RJ</p>
+    <p>Rua Antônio Pereira da Silva</p>
+    <p>📸 Instagram: @ciep.511_monnerat</p>
+</section>
+
+<footer>
+    <p>CIEP 511 Professora Alaíde Araújo Storck Melhor Marques</p>
+</footer>
+
+</body>
+</html>
